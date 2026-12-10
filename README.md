@@ -1,6 +1,11 @@
 # ALTERDUNE — RPG en C++
 
-Projet académique de programmation orientée objet.
+**Projet académique de programmation orientée objet.**
+
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![POO](https://img.shields.io/badge/POO-6A0DAD?style=flat)
+![UML](https://img.shields.io/badge/UML-F7A41D?style=flat&logo=uml&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
 ## Présentation
 
